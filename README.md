@@ -6,6 +6,14 @@ A native file manager for macOS with an editable address bar, tabs and a folder 
 
 Built in Swift with AppKit and SwiftUI. The dark interface supports English and Turkish.
 
+[![This PC showing available space on an internal APFS drive and an external exFAT SSD](docs/screenshots/drives.png)](docs/screenshots/drives.png)
+
+| Details sorted by size on disk | Icon view with multiple tabs |
+| --- | --- |
+| [![The Projects folder sorted from largest to smallest](docs/screenshots/details.png)](docs/screenshots/details.png) | [![The Fieldwork folder in icon view with a PDF selected](docs/screenshots/icons.png)](docs/screenshots/icons.png) |
+
+*Screenshots use sample drives and files. Select an image to view it at full size.*
+
 ## Build and run
 
 Use a Mac with Xcode and a Swift 6 toolchain. The deployment target is macOS 14. Tested on Apple silicon with macOS 26.5.1, Swift 6.4.4 and the macOS 26.2 SDK.
