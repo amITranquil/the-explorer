@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>io.github.amitranquil.TheExplorer</string>
+<key>CFBundleName</key><string>@NAME@</string>
+<key>CFBundleDisplayName</key><string>@NAME@</string>
+<key>CFBundleIconFile</key><string>AppIcon</string>
+<key>CFBundleExecutable</key><string>Explorer</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleDevelopmentRegion</key><string>en</string>
+<key>CFBundleLocalizations</key><array><string>tr</string><string>en</string></array>
+<key>CFBundleVersion</key><string>2</string>
+<key>CFBundleShortVersionString</key><string>0.2.0</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSDesktopFolderUsageDescription</key><string>Show and manage files you select on the Desktop.</string>
+<key>NSDocumentsFolderUsageDescription</key><string>Show and manage files you select in Documents.</string>
+<key>NSDownloadsFolderUsageDescription</key><string>Show and manage files you select in Downloads.</string>
+<key>NSRemovableVolumesUsageDescription</key><string>Show disk space and files on connected drives.</string>
+<key>NSNetworkVolumesUsageDescription</key><string>Browse folders on mounted network drives.</string>
+</dict></plist>

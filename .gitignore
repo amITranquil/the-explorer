@@ -1,0 +1,10 @@
+.build/
+.DS_Store
+/*.app/
+/ac.command
+/istem.md
+/Tasarim.png
+/Dark.png
+/PLAN.md
+.swiftpm/
+xcuserdata/
